@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="360" viewBox="0 0 720 360">
+<rect width="720" height="360" fill="#16202a"/>
+<text x="24" y="36" font-family="monospace" font-size="19" fill="#e8f0f2">ARA 704 — casos gerados por tipo (demo)</text>
+<text x="24" y="60" font-family="monospace" font-size="13" fill="#9fb6c3">3 funções · 21 casos · comportamento real do exemplo</text>
+<rect x="90" y="96" width="64" height="208" rx="30" fill="none" stroke="#9fb6c3" stroke-width="3"/>
+<path d="M 94 262 h 56 v 12 a 28 26 0 0 1 -56 0 z" fill="#2e7d5b"/>
+<text x="122" y="330" text-anchor="middle" font-family="monospace" font-size="14" fill="#e8f0f2">feliz</text>
+<text x="122" y="86" text-anchor="middle" font-family="monospace" font-size="18" fill="#e8f0f2">3</text>
+<rect x="250" y="96" width="64" height="208" rx="30" fill="none" stroke="#9fb6c3" stroke-width="3"/>
+<path d="M 254 110 h 56 v 164 a 28 26 0 0 1 -56 0 z" fill="#2563eb"/>
+<text x="282" y="330" text-anchor="middle" font-family="monospace" font-size="14" fill="#e8f0f2">limite</text>
+<text x="282" y="86" text-anchor="middle" font-family="monospace" font-size="18" fill="#e8f0f2">15</text>
+<rect x="410" y="96" width="64" height="208" rx="30" fill="none" stroke="#9fb6c3" stroke-width="3"/>
+<path d="M 414 287 h 56 v -13 a 28 26 0 0 1 -56 0 z" fill="#d97706"/>
+<text x="442" y="330" text-anchor="middle" font-family="monospace" font-size="14" fill="#e8f0f2">vazio</text>
+<text x="442" y="86" text-anchor="middle" font-family="monospace" font-size="18" fill="#e8f0f2">1</text>
+<rect x="570" y="96" width="64" height="208" rx="30" fill="none" stroke="#9fb6c3" stroke-width="3"/>
+<path d="M 574 275 h 56 v -1 a 28 26 0 0 1 -56 0 z" fill="#b3261e"/>
+<text x="602" y="330" text-anchor="middle" font-family="monospace" font-size="14" fill="#e8f0f2">erro</text>
+<text x="602" y="86" text-anchor="middle" font-family="monospace" font-size="18" fill="#e8f0f2">2</text>
+</svg>
